@@ -23,32 +23,32 @@ Repos are grouped into four tiers. Work top to bottom within a tier; tiers build
 
 | Repo | Stars | Complexity | Core Concept | Prerequisite |
 |------|------:|------------|--------------|---------------|
-| [micrograd](https://github.com/karpathy/micrograd) | 19.4k | ~150 lines | Reverse-mode autograd from scratch | Python basics |
-| [nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | 26.5k | 8 lectures | Backprop to GPT, taught step by step | micrograd |
-| [makemore](https://github.com/karpathy/makemore) | 4.6k | ~250 lines | Autoregressive char-level language models | nn-zero-to-hero |
-| [minbpe](https://github.com/karpathy/minbpe) | 11.1k | ~400 lines | Byte Pair Encoding tokenization | makemore |
+| [micrograd](https://github.com/karpathy/micrograd) | 19.5k | ~150 lines | Reverse-mode autograd from scratch | Python basics |
+| [nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | 26.6k | 8 lectures | Backprop to GPT, taught step by step | micrograd |
+| [makemore](https://github.com/karpathy/makemore) | 4.7k | ~250 lines | Autoregressive char-level language models | nn-zero-to-hero |
+| [minbpe](https://github.com/karpathy/minbpe) | 11.2k | ~400 lines | Byte Pair Encoding tokenization | makemore |
 
 **Tier 2: GPT From Scratch**
 
 | Repo | Stars | Complexity | Core Concept | Prerequisite |
 |------|------:|------------|--------------|---------------|
 | [minGPT](https://github.com/karpathy/minGPT) | 25.1k | ~300 lines | Minimal, readable GPT implementation | minbpe |
-| [nanoGPT](https://github.com/karpathy/nanoGPT) | 65.6k | ~600 lines | Fast, trainable GPT-2-style training loop (deprecated in favor of nanochat, but still the clearest read) | minGPT |
-| [nanochat](https://github.com/karpathy/nanochat) | 61.3k | Full-stack | End-to-end ChatGPT clone, $100 budget | nanoGPT |
+| [nanoGPT](https://github.com/karpathy/nanoGPT) | 65.8k | ~600 lines | Fast, trainable GPT-2-style training loop (deprecated in favor of nanochat, but still the clearest read) | minGPT |
+| [nanochat](https://github.com/karpathy/nanochat) | 61.5k | Full-stack | End-to-end ChatGPT clone, $100 budget | nanoGPT |
 
 **Tier 3: Bare-Metal C & CUDA**
 
 | Repo | Stars | Complexity | Core Concept | Prerequisite |
 |------|------:|------------|--------------|---------------|
 | [llama2.c](https://github.com/karpathy/llama2.c) | 20.6k | ~1 file C | LLM inference with zero dependencies | nanoGPT |
-| [llm.c](https://github.com/karpathy/llm.c) | 31.7k | ~1 file CUDA | LLM training in raw C/CUDA, no PyTorch | llama2.c |
+| [llm.c](https://github.com/karpathy/llm.c) | 31.8k | ~1 file CUDA | LLM training in raw C/CUDA, no PyTorch | llama2.c |
 
 **Tier 4: Autonomous Agents, Utilities & Classic ML**
 
 | Repo | Stars | Complexity | Core Concept | Prerequisite |
 |------|------:|------------|--------------|---------------|
-| [autoresearch](https://github.com/karpathy/autoresearch) | 102.3k | Agentic | Autonomous research agents on nanochat | nanochat |
-| [llm-council](https://github.com/karpathy/llm-council) | 27.6k | Small app | Multiple LLMs deliberating on one answer | nanochat |
+| [autoresearch](https://github.com/karpathy/autoresearch) | 102.7k | Agentic | Autonomous research agents on nanochat | nanochat |
+| [llm-council](https://github.com/karpathy/llm-council) | 27.8k | Small app | Multiple LLMs deliberating on one answer | nanochat |
 | [rendergit](https://github.com/karpathy/rendergit) | 2.5k | ~1 file | Flatten a git repo into one static page | none |
 | [reader3](https://github.com/karpathy/reader3) | 3.9k | Small app | Reading books together with LLMs | none |
 | [arxiv-sanity-lite](https://github.com/karpathy/arxiv-sanity-lite) | 1.7k | Small app | TF-IDF/SVM paper recommender | none |
