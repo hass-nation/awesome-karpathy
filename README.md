@@ -23,8 +23,8 @@ Repos are grouped into four tiers. Work top to bottom within a tier; tiers build
 
 | Repo | Stars | Complexity | Core Concept | Prerequisite |
 |------|------:|------------|--------------|---------------|
-| [micrograd](https://github.com/karpathy/micrograd) | 19.5k | ~150 lines | Reverse-mode autograd from scratch | Python basics |
-| [nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | 26.6k | 8 lectures | Backprop to GPT, taught step by step | micrograd |
+| [micrograd](https://github.com/karpathy/micrograd) | 19.6k | ~150 lines | Reverse-mode autograd from scratch | Python basics |
+| [nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | 26.8k | 8 lectures | Backprop to GPT, taught step by step | micrograd |
 | [makemore](https://github.com/karpathy/makemore) | 4.7k | ~250 lines | Autoregressive char-level language models | nn-zero-to-hero |
 | [minbpe](https://github.com/karpathy/minbpe) | 11.2k | ~400 lines | Byte Pair Encoding tokenization | makemore |
 
@@ -33,8 +33,8 @@ Repos are grouped into four tiers. Work top to bottom within a tier; tiers build
 | Repo | Stars | Complexity | Core Concept | Prerequisite |
 |------|------:|------------|--------------|---------------|
 | [minGPT](https://github.com/karpathy/minGPT) | 25.1k | ~300 lines | Minimal, readable GPT implementation | minbpe |
-| [nanoGPT](https://github.com/karpathy/nanoGPT) | 65.8k | ~600 lines | Fast, trainable GPT-2-style training loop (deprecated in favor of nanochat, but still the clearest read) | minGPT |
-| [nanochat](https://github.com/karpathy/nanochat) | 61.5k | Full-stack | End-to-end ChatGPT clone, $100 budget | nanoGPT |
+| [nanoGPT](https://github.com/karpathy/nanoGPT) | 66k | ~600 lines | Fast, trainable GPT-2-style training loop (deprecated in favor of nanochat, but still the clearest read) | minGPT |
+| [nanochat](https://github.com/karpathy/nanochat) | 61.6k | Full-stack | End-to-end ChatGPT clone, $100 budget | nanoGPT |
 
 **Tier 3: Bare-Metal C & CUDA**
 
@@ -47,9 +47,9 @@ Repos are grouped into four tiers. Work top to bottom within a tier; tiers build
 
 | Repo | Stars | Complexity | Core Concept | Prerequisite |
 |------|------:|------------|--------------|---------------|
-| [autoresearch](https://github.com/karpathy/autoresearch) | 102.7k | Agentic | Autonomous research agents on nanochat | nanochat |
-| [llm-council](https://github.com/karpathy/llm-council) | 27.8k | Small app | Multiple LLMs deliberating on one answer | nanochat |
-| [rendergit](https://github.com/karpathy/rendergit) | 2.5k | ~1 file | Flatten a git repo into one static page | none |
+| [autoresearch](https://github.com/karpathy/autoresearch) | 103.1k | Agentic | Autonomous research agents on nanochat | nanochat |
+| [llm-council](https://github.com/karpathy/llm-council) | 28k | Small app | Multiple LLMs deliberating on one answer | nanochat |
+| [rendergit](https://github.com/karpathy/rendergit) | 2.6k | ~1 file | Flatten a git repo into one static page | none |
 | [reader3](https://github.com/karpathy/reader3) | 3.9k | Small app | Reading books together with LLMs | none |
 | [arxiv-sanity-lite](https://github.com/karpathy/arxiv-sanity-lite) | 1.7k | Small app | TF-IDF/SVM paper recommender | none |
 | [convnetjs](https://github.com/karpathy/convnetjs) | 11.2k | JS library | CNNs trained entirely in the browser | none |
